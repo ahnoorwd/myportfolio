@@ -3,7 +3,7 @@ import Layout from "../Layout/Layout";
 import Home from "../Pages/Home";
 import About from "../Pages/About";
 import Skills from "../Pages/SkillsSection ";
-import Project from "../Pages/Project";
+import Project from "../Pages/Projects";
 import Certificate from "../Pages/Certificate";
 import Education from "../Pages/Education";
 import Contact from "../Pages/Contact";
@@ -12,6 +12,7 @@ import FrontendSkills from "../Pages/FrontendSkills ";
 import BackendSkills from "../Pages/BackendSkills ";
 import ProgrammingLanguages from "../Pages/ProgrammingLanguages ";
 import CoreSkills from "../Pages/CoreSkills";
+import Projects from "../Pages/Projects";
 
 export const router = createBrowserRouter([
   {
@@ -32,7 +33,7 @@ export const router = createBrowserRouter([
       },
       {
         path:'/project',
-        element:<Project></Project>
+        element:<Projects></Projects>
       },
       {
         path:'/certificates',
@@ -62,6 +63,9 @@ export const router = createBrowserRouter([
         path:'/coreskills',
         element:<CoreSkills></CoreSkills>
       },
+      
+   
     ],
+    
   },
 ]);
