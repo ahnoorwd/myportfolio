@@ -2,12 +2,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import profile from "../assets/noorprofilefacebook.jpg"; // <-- replace with your image path
 import StatsSection from "./StatsSection";
-import { div } from "framer-motion/client";
+// import { div } from "framer-motion/client";
+import LatestNews from "./LatestNews";
 
 const Home = () => {
   return (
     <div>
-         <div className="min-h-screen flex flex-col-reverse md:flex-row items-center justify-center px-6 md:px-16 bg-gradient-to-r from-[#1a1a2e] via-[#16213e] to-[#0f3460] text-white">
+         <div className="min-h-screen py-6 flex flex-col-reverse md:flex-row items-center justify-center px-6 md:px-16 bg-gradient-to-r from-[#1a1a2e] via-[#16213e] to-[#0f3460] text-white ">
       {/* Left Section */}
       <div className="w-full md:w-1/2 flex flex-col justify-center mt-10 md:mt-0 space-y-5 px-8">
         <motion.h1
@@ -84,8 +85,9 @@ const Home = () => {
          </div>
 
 
-
+         <LatestNews></LatestNews>
          <StatsSection></StatsSection>
+         
     </div>
     
   );

@@ -21,7 +21,7 @@ const StatsSection = () => {
       title: "Lab Reports Done",
       desc: "Various university lab projects & reports",
       gradient: "from-green-500 via-emerald-500 to-lime-500",
-      link: "/project",
+      link: "/alllabreports",
     },
     {
       icon: <Trophy className="w-10 h-10 text-white" />,

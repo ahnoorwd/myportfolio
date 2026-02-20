@@ -13,6 +13,7 @@ import BackendSkills from "../Pages/BackendSkills ";
 import ProgrammingLanguages from "../Pages/ProgrammingLanguages ";
 import CoreSkills from "../Pages/CoreSkills";
 import Projects from "../Pages/Projects";
+import Alllabreports from "../Pages/Alllabreports";
 
 export const router = createBrowserRouter([
   {
@@ -62,6 +63,10 @@ export const router = createBrowserRouter([
       {
         path:'/coreskills',
         element:<CoreSkills></CoreSkills>
+      },
+      {
+        path:'/alllabreports',
+        element:<Alllabreports></Alllabreports>
       },
       
    
