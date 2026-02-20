@@ -109,7 +109,7 @@ const About = () => {
               <a
                 target="_blank"
                 rel="noopener noreferrer"
-                href="https://www.facebook.com/abdulhannann.noor"
+                href="/LatestNews"
                 className="btn btn-primary btn-wide font-semibold"
               >
                 Let’s Connect
