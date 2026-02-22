@@ -60,7 +60,7 @@ const Footer = () => {
           <div className="flex justify-center md:justify-end gap-6 mt-4">
             {/* Facebook */}
             <a
-              href="https://facebook.com"
+              href="https://www.facebook.com/abdulhannann.noor/"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative text-2xl text-gray-300 hover:text-blue-500 transition-transform duration-300 hover:scale-125"
@@ -71,7 +71,7 @@ const Footer = () => {
 
             {/* GitHub */}
             <a
-              href="https://github.com"
+              href="https://github.com/ahnoorwd"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative text-2xl text-gray-300 hover:text-white transition-transform duration-300 hover:scale-125"
@@ -82,7 +82,7 @@ const Footer = () => {
 
             {/* LinkedIn */}
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/abdul-hannan-noor-en/"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative text-2xl text-gray-300 hover:text-blue-400 transition-transform duration-300 hover:scale-125"

@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import profile from "../assets/noorprofilefacebook.jpg"; // <-- replace with your image path
 import StatsSection from "./StatsSection";
+import profileWinter from "../assets/noorwinter.jpeg"
 // import { div } from "framer-motion/client";
 import LatestNews from "./LatestNews";
 
@@ -47,7 +48,7 @@ const Home = () => {
           className="flex flex-wrap gap-4 mt-4"
         >
           <a
-            href="/public/certificate (1).pdf" // replace with your CV file path
+            href="/CURRICULLAM  VITAE.pdf" // replace with your CV file path
             download
             className="px-6 py-3 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold shadow-md hover:shadow-lg hover:scale-105 transition-transform duration-300"
           >
@@ -73,7 +74,7 @@ const Home = () => {
         <div className="relative">
           <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-md opacity-70"></div>
           <img
-             src={profile}
+             src={profileWinter}
             alt="AH NOOR"
             className="relative rounded-full w-64 h-64 md:w-80 md:h-80 object-cover border-4 border-indigo-400 shadow-xl"
           />

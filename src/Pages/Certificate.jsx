@@ -1,6 +1,9 @@
 import React from "react";
 import { FileText, ExternalLink } from "lucide-react";
 import certPdf from "../assets/certificate (1).pdf";
+// import certificate2 from "../assets/certificate (1).pdf";
+// import certificate3 from "../assets/";
+// import certificate4 from "../assets/Generative AI Overview for Project Managers.pdf";
 
 const certificates = [
   {
@@ -11,21 +14,21 @@ const certificates = [
   },
   {
     id: 2,
-    title: "React Developer",
-    issuer: "Udemy",
-    file: certPdf,
+    title: "Introduction to Digital Business Skills",
+    issuer: "HP Foundation",
+    file: "/certificate (1).pdf",
   },
   {
     id: 3,
-    title: "JavaScript Mastery",
-    issuer: "Coursera",
-    file: certPdf,
+    title: "LinkedIn Marketing Solutions Fundamentals",
+    issuer: "GrameenPhone Academy",
+    file: "/certificate-linkedin-101.pdf",
   },
    {
     id: 4,
-    title: "Next.js Advanced",
-    issuer: "Coursera",
-    file: certPdf,
+    title: "Generative AI Overview for Project Managers",
+    issuer: "Project Management Institute",
+    file: "/Generative AI Overview for Project Managers.pdf",
   },
 ];
 
@@ -38,8 +41,8 @@ const Certificate = () => {
 
       {/* Header */}
       <div className="text-center mb-14 relative">
-        <h2 className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
-          My Certificates
+        <h2 className="text-2xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+          AI & Machine Learning Certifications ⭐
         </h2>
         <p className="text-gray-600 mt-4 max-w-2xl mx-auto leading-relaxed">
           Click any certificate to view the official PDF.

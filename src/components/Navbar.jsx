@@ -1,5 +1,7 @@
 import React from "react";
 import { FaHome, FaGithub } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa6";
+import { SiGithub } from "react-icons/si";
 import { FcAbout } from "react-icons/fc";
 import { GiSkills } from "react-icons/gi";
 import { GrProjects } from "react-icons/gr";
@@ -16,8 +18,16 @@ const Navbar = () => {
         { to: "/about", icon: <FcAbout />, label: "About" },
         { to: "/skills", icon: <GiSkills />, label: "Skills" },
         { to: "/project", icon: <GrProjects />, label: "Projects" },
-        { to: "/certificates", icon: <LiaCertificateSolid />, label: "Certificates" },
-        { to: "/education", icon: <MdOutlineCastForEducation />, label: "Education" },
+        {
+          to: "/certificates",
+          icon: <LiaCertificateSolid />,
+          label: "Certificates",
+        },
+        {
+          to: "/education",
+          icon: <MdOutlineCastForEducation />,
+          label: "Education",
+        },
         { to: "/contact", icon: <IoIosContact />, label: "Contact" },
       ].map((link) => (
         <li key={link.to}>
@@ -25,7 +35,9 @@ const Navbar = () => {
             to={link.to}
             className={({ isActive }) =>
               `flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-300 hover:bg-indigo-600 hover:text-white ${
-                isActive ? "bg-indigo-700 text-white font-semibold" : "text-gray-300"
+                isActive
+                  ? "bg-indigo-700 text-white font-semibold"
+                  : "text-gray-300"
               }`
             }
           >
@@ -50,7 +62,12 @@ const Navbar = () => {
               viewBox="0 0 24 24"
               stroke="currentColor"
             >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
             </svg>
           </label>
           <ul
@@ -66,7 +83,11 @@ const Navbar = () => {
           to="/"
           className="text-2xl font-bold tracking-wide bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent"
         >
-          AH NOOR
+          {/* Small devices */}
+          <span className="md:hidden">NOOR</span>
+
+          {/* Medium and up */}
+          <span className="hidden md:inline">AH NOOR</span>
         </NavLink>
       </div>
 
@@ -78,20 +99,20 @@ const Navbar = () => {
       {/* Right side buttons */}
       <div className="navbar-end space-x-4">
         <a
-          href="https://www.linkedin.com"
+          href="https://www.linkedin.com/in/abdul-hannan-noor-en/"
           target="_blank"
           rel="noopener noreferrer"
           className="btn bg-gradient-to-r from-blue-500 to-indigo-600 text-white border-none hover:scale-105 hover:shadow-lg transition-transform duration-300 flex items-center gap-2"
         >
-          LinkedIn
+          <FaLinkedin /> LinkedIn
         </a>
         <a
-          href="https://github.com"
+          href="https://github.com/ahnoorwd"
           target="_blank"
           rel="noopener noreferrer"
           className="btn bg-gradient-to-r from-blue-500 to-indigo-600 text-white border-none hover:scale-105 hover:shadow-lg transition-transform duration-300 flex items-center gap-2"
         >
-          GitHub
+          <SiGithub /> GitHub
         </a>
       </div>
     </div>
