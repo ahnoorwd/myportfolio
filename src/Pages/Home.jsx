@@ -48,7 +48,7 @@ const Home = () => {
           className="flex flex-wrap gap-4 mt-4"
         >
           <a
-            href="/CURRICULLAM  VITAE.pdf" // replace with your CV file path
+            href="/UpdatedCv2026 (2).pdf" // replace with your CV file path
             download
             className="px-6 py-3 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold shadow-md hover:shadow-lg hover:scale-105 transition-transform duration-300"
           >
