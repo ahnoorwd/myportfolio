@@ -14,7 +14,8 @@ import ProgrammingLanguages from "../Pages/ProgrammingLanguages ";
 import CoreSkills from "../Pages/CoreSkills";
 import Projects from "../Pages/Projects";
 import Alllabreports from "../Pages/Alllabreports";
-import LatestNews from "../Pages/LatestNews";
+// import LatestNews from "../Pages/LatestNews";
+import HireMe from "../Pages/HireMe";
 
 export const router = createBrowserRouter([
   {
@@ -69,9 +70,13 @@ export const router = createBrowserRouter([
         path:'/alllabreports',
         element:<Alllabreports></Alllabreports>
       },
+      // {
+      //   path:'/LatestNews',
+      //   element:<LatestNews></LatestNews>
+      // },
       {
-        path:'/LatestNews',
-        element:<LatestNews></LatestNews>
+        path:'/hire-me',
+        element:<HireMe></HireMe>
       },
       
    

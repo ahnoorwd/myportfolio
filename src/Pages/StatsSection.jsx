@@ -1,5 +1,5 @@
 import React from "react";
-import { Trophy, Code, FileText, GraduationCap } from "lucide-react";
+import { Trophy, Code, FileText, GraduationCap, ArrowUpRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router";
 
@@ -8,84 +8,133 @@ const StatsSection = () => {
 
   const stats = [
     {
-      icon: <GraduationCap className="w-10 h-10 text-white" />,
+      icon: GraduationCap,
       number: "3",
-      title: "Academic Levels Completed",
+      title: "Academic Levels",
       desc: "SSC, HSC and pursuing B.Sc. in CSE",
-      gradient: "from-blue-600 via-indigo-600 to-purple-600",
+      color: "from-cyan-400 to-blue-500",
+      glow: "shadow-cyan-500/20",
       link: "/education",
     },
     {
-      icon: <FileText className="w-10 h-10 text-white" />,
+      icon: FileText,
       number: "10+",
-      title: "Lab Reports Done",
-      desc: "Various university lab projects & reports",
-      gradient: "from-green-500 via-emerald-500 to-lime-500",
+      title: "Lab Reports",
+      desc: "University lab projects and reports",
+      color: "from-emerald-400 to-teal-500",
+      glow: "shadow-emerald-500/20",
       link: "/alllabreports",
     },
     {
-      icon: <Trophy className="w-10 h-10 text-white" />,
+      icon: Trophy,
       number: "5+",
-      title: "Certificates Earned",
-      desc: "Online courses & skill certifications",
-      gradient: "from-yellow-500 via-orange-500 to-pink-500",
+      title: "Certificates",
+      desc: "Online courses and skill certifications",
+      color: "from-amber-400 to-orange-500",
+      glow: "shadow-orange-500/20",
       link: "/certificates",
     },
     {
-      icon: <Code className="w-10 h-10 text-white" />,
+      icon: Code,
       number: "10+",
-      title: "Projects & Assignments",
+      title: "Projects",
       desc: "Practical coding and web projects",
-      gradient: "from-fuchsia-500 via-purple-500 to-indigo-500",
+      color: "from-fuchsia-400 to-purple-500",
+      glow: "shadow-purple-500/20",
       link: "/project",
     },
   ];
 
   return (
-    <section className="py-20 bg-base-200">
-      <div className="container mx-auto px-6 text-center">
-        <motion.h2
-          initial={{ opacity: 0, y: -20 }}
+    <section className="relative overflow-hidden bg-[#070A13] py-24 text-white">
+      {/* Background Effects */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(34,211,238,0.18),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(168,85,247,0.18),transparent_30%)]" />
+      <div className="absolute left-1/2 top-0 h-px w-3/4 -translate-x-1/2 bg-gradient-to-r from-transparent via-cyan-400/70 to-transparent" />
+
+      <div className="relative mx-auto max-w-7xl px-6">
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: -25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="text-4xl font-bold mb-12"
+          transition={{ duration: 0.7 }}
+          viewport={{ once: true }}
+          className="mx-auto mb-16 max-w-3xl text-center"
         >
-          My <span className="text-primary">Achievements</span>
-        </motion.h2>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.35em] text-cyan-300">
+            Portfolio Highlights
+          </p>
 
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-          {stats.map((item, index) => (
-            <motion.div
-              key={index}
-              whileHover={{ scale: 1.08 }}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              onClick={() => navigate(item.link)}
-              className={`cursor-pointer relative group p-8 rounded-2xl shadow-xl bg-gradient-to-br ${item.gradient} text-white transition-transform duration-300 hover:shadow-2xl hover:brightness-110`}
-            >
-              {/* Glow animation border */}
-              <div className="absolute inset-0 rounded-2xl bg-white/10 opacity-0 group-hover:opacity-100 blur-xl transition duration-500"></div>
+          <h2 className="text-4xl font-black md:text-6xl">
+            My{" "}
+            <span className="bg-gradient-to-r from-cyan-300 via-blue-400 to-purple-400 bg-clip-text text-transparent">
+              Achievements
+            </span>
+          </h2>
 
-              <div className="flex flex-col items-center space-y-4 relative z-10">
-                <motion.div
-                  animate={{ y: [0, -6, 0] }}
-                  transition={{ repeat: Infinity, duration: 2 }}
-                  className="p-3 bg-white/20 rounded-full backdrop-blur-sm"
-                >
-                  {item.icon}
-                </motion.div>
-                <motion.h3
-                  whileInView={{ scale: [0.9, 1] }}
-                  className="text-4xl font-extrabold drop-shadow-md"
-                >
-                  {item.number}
-                </motion.h3>
-                <p className="font-semibold text-lg">{item.title}</p>
-                <p className="text-sm text-white/90">{item.desc}</p>
-              </div>
-            </motion.div>
-          ))}
+          <p className="mt-5 text-sm leading-7 text-slate-300 md:text-base">
+            A quick overview of my academic progress, reports, certificates,
+            and practical development experience.
+          </p>
+        </motion.div>
+
+        {/* Cards */}
+        <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
+          {stats.map((item, index) => {
+            const Icon = item.icon;
+
+            return (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 35 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: index * 0.1 }}
+                viewport={{ once: true }}
+                onClick={() => navigate(item.link)}
+                className="group relative cursor-pointer overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] p-7 shadow-2xl shadow-black/30 backdrop-blur-xl transition-all duration-500 hover:-translate-y-3 hover:border-white/20"
+              >
+                {/* Glow */}
+                <div
+                  className={`absolute -right-16 -top-16 h-40 w-40 rounded-full bg-gradient-to-br ${item.color} opacity-20 blur-3xl transition-all duration-500 group-hover:opacity-40`}
+                />
+
+                {/* Hover line */}
+                <div
+                  className={`absolute left-0 top-0 h-1 w-0 bg-gradient-to-r ${item.color} transition-all duration-500 group-hover:w-full`}
+                />
+
+                <div className="relative z-10">
+                  <div className="mb-8 flex items-center justify-between">
+                    <div
+                      className={`grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br ${item.color} shadow-lg ${item.glow}`}
+                    >
+                      <Icon className="h-8 w-8 text-white" />
+                    </div>
+
+                    <span className="grid h-10 w-10 place-items-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition-all duration-300 group-hover:bg-white group-hover:text-slate-950">
+                      <ArrowUpRight className="h-5 w-5" />
+                    </span>
+                  </div>
+
+                  <h3 className="text-5xl font-black tracking-tight">
+                    {item.number}
+                  </h3>
+
+                  <h4 className="mt-4 text-xl font-bold text-white">
+                    {item.title}
+                  </h4>
+
+                  <p className="mt-3 text-sm leading-6 text-slate-300">
+                    {item.desc}
+                  </p>
+
+                  <div className="mt-7 flex items-center gap-3 text-sm font-semibold text-slate-300">
+                    <span className={`h-px w-8 bg-gradient-to-r ${item.color}`} />
+                    View Details
+                  </div>
+                </div>
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </section>
